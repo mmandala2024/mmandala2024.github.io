@@ -1,150 +1,141 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Professional portfolio in data analytics, business intelligence, data engineering and data science.">
-  <title>Your Name | Data Analytics & Data Science</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mounika Mandala — Senior Data Analyst specializing in analytics, business intelligence, data engineering, and applied data science.">
+  <meta name="theme-color" content="#0b1426">
+  <title>Mounika Mandala | Senior Data Analyst</title>
   <style>
-    :root{--navy:#0b1426;--navy2:#13223b;--ink:#17243a;--muted:#64748b;--blue:#6ea8ff;--line:#e5eaf2;--paper:#f5f7fb;--white:#fff}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
-    header{background:var(--navy);color:#fff;position:relative;overflow:hidden}
-    header:before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;right:-180px;top:-310px;background:radial-gradient(circle,#244a7d 0,rgba(36,74,125,0) 70%)}
-    nav{height:76px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1;border-bottom:1px solid #ffffff20}
-    .brand{font-weight:800;letter-spacing:.08em}.brand span{color:var(--blue)}
-    .navlinks{display:flex;gap:25px;font-size:13px;color:#c4d0e2}.navlinks a:hover{color:#fff}
-    .hero{padding:100px 0 90px;position:relative;z-index:1;max-width:820px}
-    .eyebrow{color:#9fc4ff;text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:800}
-    h1{font-size:clamp(42px,7vw,72px);line-height:1.06;letter-spacing:-.045em;margin:18px 0 22px}
-    .hero p{color:#c4d0e2;font-size:18px;max-width:690px;margin:0 0 30px}
-    .actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;padding:12px 18px;border-radius:9px;font-weight:700;font-size:14px;border:1px solid #ffffff40}.btn.primary{background:#fff;color:var(--navy);border-color:#fff}.btn.secondary{color:#fff}
-    section{padding:76px 0}.section-head{max-width:700px;margin-bottom:30px}.kicker{color:#326dc0;text-transform:uppercase;font-size:11px;letter-spacing:.15em;font-weight:800}
-    h2{font-size:clamp(29px,4vw,40px);letter-spacing:-.035em;line-height:1.15;margin:9px 0 12px}.lead{color:var(--muted);margin:0}
-    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-28px;position:relative;z-index:2}
-    .stat,.card,.skill{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 8px 28px #0b142608}
-    .stat strong{display:block;font-size:30px;letter-spacing:-.04em;color:var(--navy)}.stat span{font-size:13px;color:var(--muted)}
-    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:start}.about-copy p{color:#526176}
-    .taglist{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tag{font-size:12px;padding:6px 10px;border-radius:99px;background:#eaf1fb;color:#28558e;font-weight:650}
-    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{padding:24px;transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-3px);box-shadow:0 14px 35px #0b142610}
-    .card-icon{width:40px;height:40px;border-radius:11px;background:#eaf1fb;color:#2866b5;display:grid;place-items:center;font-weight:800;margin-bottom:15px}
-    .card h3{margin:0 0 7px;font-size:18px}.card p{color:var(--muted);font-size:14px;margin:0 0 14px}.meta{font-size:12px;color:#426da8;font-weight:700}
-    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill h3{margin:0 0 12px;font-size:16px}.skill p{margin:0;color:var(--muted);font-size:14px}
-    .timeline{border-left:2px solid #d8e3f2;margin-left:8px;padding-left:25px}.job{position:relative;margin:0 0 28px}.job:before{content:"";position:absolute;width:10px;height:10px;background:#3979c8;border:3px solid #e4eefb;border-radius:50%;left:-33px;top:7px}.job h3{margin:0;font-size:17px}.job .sub{font-size:13px;color:#4775ad;font-weight:700}.job p{color:var(--muted);margin:8px 0 0;font-size:14px}
-    .contact{background:var(--navy);color:#fff;border-radius:20px;padding:42px}.contact p{color:#c4d0e2}.contact .btn{margin-top:12px}
-    footer{padding:28px 0;color:#7b8798;font-size:12px;text-align:center}
-    @media(max-width:760px){.navlinks{gap:12px;font-size:11px}.navlinks a:nth-child(2),.navlinks a:nth-child(3){display:none}.hero{padding:76px 0 72px}.stats{grid-template-columns:1fr;margin-top:16px}.about-grid,.skills{grid-template-columns:1fr}.cards{grid-template-columns:1fr}section{padding:58px 0}.contact{padding:28px}}
+    :root{--bg:#0b1426;--panel:#101d33;--panel2:#13223b;--text:#f6f8fc;--muted:#b9c6d9;--soft:#8ea4c3;--line:rgba(190,210,240,.16);--accent:#8db8ff;--accent2:#c3d9ff;--white:#fff;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:radial-gradient(circle at 88% 8%,rgba(45,105,180,.28),transparent 28%),var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(11,20,38,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-weight:850;letter-spacing:.08em;font-size:1.05rem}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:28px;color:var(--muted);font-size:.92rem}.navlinks a:hover,.textlink:hover{color:var(--white)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:var(--white);border-radius:10px;padding:8px 12px}
+    section{padding:92px 0}.hero{min-height:650px;display:flex;align-items:center;padding-top:76px}
+    .eyebrow{color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:.19em;text-transform:uppercase}
+    h1{font-size:clamp(2.8rem,7vw,5.7rem);line-height:1.02;letter-spacing:-.055em;max-width:900px;margin:22px 0}
+    h1 em{font-style:normal;color:var(--accent2)}.lead{font-size:1.16rem;color:var(--muted);max-width:760px}
+    .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:11px;font-weight:750;border:1px solid var(--line);transition:.2s}
+    .btn.primary{background:#f7f9ff;color:#101a2d}.btn.secondary{color:var(--white)}.btn:hover{transform:translateY(-2px)}
+    .quick{display:flex;flex-wrap:wrap;gap:12px;margin-top:48px}.pill{border:1px solid var(--line);background:rgba(255,255,255,.035);padding:8px 13px;border-radius:999px;color:var(--muted);font-size:.86rem}
+    .section-head{max-width:760px;margin-bottom:34px}.section-head h2{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.04em;line-height:1.1;margin:10px 0}.section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:linear-gradient(145deg,rgba(20,36,61,.94),rgba(15,27,47,.94));border:1px solid var(--line);border-radius:18px;padding:25px}
+    .card h3{margin:0 0 8px;font-size:1.18rem}.card p{color:var(--muted);margin:0}.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tag{font-size:.78rem;color:#d6e5ff;border:1px solid rgba(141,184,255,.23);padding:5px 9px;border-radius:999px}
+    .about-layout{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}.statgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stat{padding:20px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.035)}.stat strong{display:block;font-size:1.8rem;letter-spacing:-.04em}.stat span{font-size:.86rem;color:var(--muted)}
+    .timeline{display:grid;gap:16px}.role{position:relative;padding:24px 26px 24px 30px;border-left:2px solid rgba(141,184,255,.55);background:rgba(255,255,255,.035);border-radius:0 15px 15px 0}
+    .role h3{margin:0;font-size:1.2rem}.role .meta{color:var(--accent2);font-size:.92rem;margin:3px 0 12px}.role ul{margin:0;padding-left:20px;color:var(--muted)}.role li{margin:7px 0}
+    .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.skillbox{padding:20px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.03)}.skillbox h3{font-size:1rem;margin:0 0 9px}.skillbox p{color:var(--muted);font-size:.92rem;margin:0}
+    .edu{display:grid;grid-template-columns:1fr 1fr;gap:16px}.edu .card small{color:var(--accent2);font-weight:700}
+    .contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.textlink{color:var(--accent2);text-decoration:underline;text-underline-offset:4px}
+    footer{border-top:1px solid var(--line);padding:26px 0;color:var(--soft);font-size:.86rem}
+    @media(max-width:760px){.wrap{width:min(100% - 32px,var(--max))}section{padding:68px 0}.hero{min-height:auto;padding:76px 0}.navlinks{display:none;position:absolute;top:75px;left:0;right:0;padding:18px 24px;background:#0b1426;border-bottom:1px solid var(--line);flex-direction:column;gap:14px}.navlinks.open{display:flex}.menu{display:block}.grid,.about-layout,.skills,.edu{grid-template-columns:1fr}.statgrid{grid-template-columns:repeat(2,1fr)}}
   </style>
 </head>
 <body>
-<header id="top">
-  <div class="wrap">
-    <nav>
-      <a class="brand" href="#top">YOUR NAME<span>.</span></a>
-      <div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
-    </nav>
-    <div class="hero">
-      <div class="eyebrow">Data Analytics · Business Intelligence · Data Science</div>
-      <h1>Turning complex data into meaningful business decisions.</h1>
-      <p>Data professional with 6+ years of experience across analytics, financial and healthcare operations, business intelligence, data transformation, and automation. I build reliable data solutions and translate analysis into clear business action.</p>
-      <div class="actions">
-        <a class="btn primary" href="#projects">Explore projects ↓</a>
-        <a class="btn secondary" href="assets/Your-Name-Resume.pdf">Download resume</a>
-      </div>
-    </div>
+<header><nav class="wrap">
+  <a class="brand" href="#home">MOUNIKA MANDALA<span>.</span></a>
+  <button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">Menu</button>
+  <div class="navlinks">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Selected Work</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
   </div>
-</header>
-
+</nav></header>
 <main>
-  <div class="wrap">
-    <div class="stats">
-      <div class="stat"><strong>6+ years</strong><span>Professional experience</span></div>
-      <div class="stat"><strong>Analytics</strong><span>Business intelligence & decision support</span></div>
-      <div class="stat"><strong>End-to-end</strong><span>Data analysis, transformation & reporting</span></div>
+<section class="hero wrap" id="home">
+  <div>
+    <div class="eyebrow">Data Analytics · Business Intelligence · Data Science</div>
+    <h1>Turning complex data into <em>meaningful business decisions.</em></h1>
+    <p class="lead">I'm Mounika Mandala, a Senior Data Analyst with 6+ years of experience across healthcare, banking, and technology. I build reliable data solutions, strengthen data quality and traceability, and translate analysis into clear business action.</p>
+    <div class="actions">
+      <a class="btn primary" href="#work">Explore selected work ↓</a>
+      <a class="btn secondary" href="assets/Mounika_Mandala_Resume.pdf" target="_blank" rel="noopener">Download resume ↗</a>
+    </div>
+    <div class="quick"><span class="pill">SQL · Python · R</span><span class="pill">Power BI · Tableau</span><span class="pill">Snowflake · dbt · Azure</span><span class="pill">Data lineage & governance</span></div>
+  </div>
+</section>
+
+<section id="about"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">About</div><h2>Analytics grounded in business context.</h2><p>My work spans data analysis, ETL/ELT, dimensional modeling, predictive analytics, KPI reporting, and data governance. I partner with stakeholders to make complex information more accurate, traceable, and useful.</p></div>
+  <div class="about-layout">
+    <div class="card"><h3>How I create value</h3><p>I bring together analytical problem-solving and practical delivery: from integrating large datasets and improving pipeline reliability to designing dashboards, investigating variances, and communicating findings. My focus is on trustworthy data and measurable operational outcomes.</p><div class="tagrow"><span class="tag">Business-focused analysis</span><span class="tag">Data quality</span><span class="tag">Stakeholder collaboration</span><span class="tag">Automation</span></div></div>
+    <div class="statgrid">
+      <div class="stat"><strong>6+</strong><span>Years of experience</span></div>
+      <div class="stat"><strong>15 TB</strong><span>Legacy data processed annually</span></div>
+      <div class="stat"><strong>12M+</strong><span>Records processed nightly in pipeline work</span></div>
+      <div class="stat"><strong>15+</strong><span>Power BI dashboards developed</span></div>
     </div>
   </div>
+</div></section>
 
-  <section id="about">
-    <div class="wrap about-grid">
-      <div class="about-copy">
-        <div class="kicker">About me</div><h2>Analytical thinking. Practical outcomes.</h2>
-        <p>I am a Business Analytics graduate from Florida Atlantic University with 6+ years of professional experience supporting data-driven operations across healthcare and financial services. My work spans data analysis, SQL-based problem solving, reporting, process improvement, data quality, and workflow optimization.</p>
-        <p>I enjoy connecting technical analysis with business context: understanding the question, preparing trustworthy data, communicating the findings, and helping teams make better decisions.</p>
-        <div class="taglist"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Azure</span><span class="tag">PySpark</span><span class="tag">Data Quality</span><span class="tag">Data Lineage</span></div>
-      </div>
-      <div class="card">
-        <div class="kicker">Focus areas</div>
-        <h3>What I bring</h3>
-        <p><b>Business analytics</b><br>KPIs, trends, operational insights and stakeholder reporting.</p>
-        <p><b>Data engineering</b><br>ETL workflows, data transformation, validation and scalable processing.</p>
-        <p><b>Applied data science</b><br>Exploratory analysis, statistical thinking and predictive modeling.</p>
-      </div>
-    </div>
-  </section>
+<section id="experience"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Experience</div><h2>Building dependable data solutions.</h2><p>Professional experience across analytics, financial and healthcare operations, data transformation, and automation.</p></div>
+  <div class="timeline">
+    <article class="role"><h3>Senior Data Analyst · Signicana LA LLC</h3><div class="meta">Los Angeles, CA · Sep 2026 – Present</div><ul>
+      <li>Built dbt models in Snowflake across 5 business domains, documenting lineage, source-to-target mappings, transformation logic, and dependencies; standardized metrics and testing, reducing discrepancy tickets by 50%.</li>
+      <li>Optimized Python, SQL, PySpark, and Microsoft Fabric pipelines processing 12M+ records nightly, reducing runtime from 4 hours to 45 minutes and compute costs by 20%.</li>
+      <li>Developed 15+ Power BI dashboards covering 15,000+ providers and reduced KPI report preparation from 30 minutes to 5 minutes.</li>
+      <li>Created Tableau views and automated financial reconciliation, variance analysis, and data-quality monitoring across operational and financial data.</li>
+    </ul></article>
+    <article class="role"><h3>Senior Data Analyst · Conduent Business Services LLP</h3><div class="meta">Visakhapatnam, India · Jun 2022 – Aug 2024</div><ul>
+      <li>Engineered Python validation workflows with Azure Functions to scan 12M+ financial claims records daily, achieving 99.8% anomaly-detection accuracy and reducing manual review by 6 hours per day.</li>
+      <li>Automated Azure Data Factory and PySpark workflows to cleanse 15 TB of legacy claims data annually, cutting processing time from 4 hours to 45 minutes and reducing errors by 85%.</li>
+      <li>Integrated 20M+ daily records from REST APIs, on-premises SQL databases, and FTP sources; documented end-to-end lineage and achieved 99.9% data availability.</li>
+      <li>Developed an R-based churn scoring model that improved retention by 4%, increased campaign efficiency by 15%, and protected an estimated $200K in annual revenue.</li>
+      <li>Optimized star-schema SQL models across 20 business touchpoints and implemented Power BI row-level security and governance controls.</li>
+    </ul></article>
+    <article class="role"><h3>Business Data Analyst · Concentrix</h3><div class="meta">Visakhapatnam, India · Jul 2018 – Apr 2022</div><ul>
+      <li>Analyzed claims-processing metrics, transaction exceptions, and payment discrepancies to identify root causes and operational bottlenecks.</li>
+      <li>Created Python validation scripts that reduced missing-field errors from 4 per 1,000 records to 0.5 per 1,000 and saved 8 hours of manual review per week.</li>
+      <li>Built an R-based anomaly-detection engine with 93% precision and automated SQL reconciliation for 20M+ nightly records, achieving 99.7% data accuracy.</li>
+      <li>Automated ETL integration of 10M+ daily events into Power BI and designed segmentation and A/B testing analyses that improved engagement by 8%.</li>
+    </ul></article>
+  </div>
+</div></section>
 
-  <section id="projects" style="background:#edf2f8">
-    <div class="wrap">
-      <div class="section-head"><div class="kicker">Selected work</div><h2>Projects & case studies</h2><p class="lead">A selection of portfolio case studies. Project links, datasets, notebooks and dashboard previews will be added as each project is published.</p></div>
-      <div class="cards">
-        <article class="card"><div class="card-icon">01</div><h3>Healthcare Claims Analytics</h3><p>Explore claims trends, processing performance, exceptions and data quality using a synthetic or public dataset.</p><div class="meta">SQL · Python · Power BI</div></article>
-        <article class="card"><div class="card-icon">02</div><h3>Banking & Loan Analytics</h3><p>Analyze application pipelines, verification stages, turnaround times and operational performance.</p><div class="meta">SQL · Python · Tableau</div></article>
-        <article class="card"><div class="card-icon">03</div><h3>ETL Pipeline Optimization</h3><p>Demonstrate ingestion, transformation, validation, orchestration and monitoring in a reproducible pipeline.</p><div class="meta">Python · PySpark · Azure</div></article>
-        <article class="card"><div class="card-icon">04</div><h3>Data Quality & Lineage</h3><p>Build profiling checks, validation rules, lineage documentation and data observability examples.</p><div class="meta">SQL · Python · dbt</div></article>
-        <article class="card"><div class="card-icon">05</div><h3>Customer Churn Prediction</h3><p>Use exploratory analysis and machine learning to identify churn drivers and evaluate model performance.</p><div class="meta">Python · Pandas · Scikit-learn</div></article>
-        <article class="card"><div class="card-icon">06</div><h3>Executive BI Dashboard</h3><p>Design a concise KPI dashboard with clear definitions, useful drilldowns and decision-ready insights.</p><div class="meta">Power BI · Tableau · SQL</div></article>
-      </div>
-    </div>
-  </section>
+<section id="work"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Selected Work</div><h2>Problems solved with data.</h2><p>Representative work drawn from my professional experience. Descriptions summarize the work and outcomes listed in my resume; proprietary datasets and implementation details are not included.</p></div>
+  <div class="grid">
+    <article class="card"><h3>Data pipeline modernization</h3><p>Optimized Azure Data Factory, PySpark, Python, SQL, and Microsoft Fabric workflows to improve processing speed, reliability, and cost efficiency across high-volume data.</p><div class="tagrow"><span class="tag">12M+ nightly records</span><span class="tag">4h → 45m</span><span class="tag">20% lower compute cost</span></div></article>
+    <article class="card"><h3>Data lineage & trusted reporting</h3><p>Documented source-to-target mappings, transformation logic, and dependencies; standardized metric definitions and automated checks to improve traceability and reduce reporting discrepancies.</p><div class="tagrow"><span class="tag">Snowflake</span><span class="tag">dbt</span><span class="tag">5 business domains</span></div></article>
+    <article class="card"><h3>Operational BI & KPI dashboards</h3><p>Designed Power BI and Tableau reporting to surface provider, claims, inventory, accounting, payroll, and transaction trends for business stakeholders.</p><div class="tagrow"><span class="tag">15+ Power BI dashboards</span><span class="tag">15K+ providers</span><span class="tag">12 KPIs</span></div></article>
+    <article class="card"><h3>Predictive analytics & anomaly detection</h3><p>Applied R and Python methods for churn scoring, anomaly detection, segmentation, and experimentation to support retention, quality monitoring, and operational decisions.</p><div class="tagrow"><span class="tag">93% anomaly precision</span><span class="tag">Churn modeling</span><span class="tag">A/B testing</span></div></article>
+  </div>
+</div></section>
 
-  <section id="experience">
-    <div class="wrap">
-      <div class="section-head"><div class="kicker">Career journey</div><h2>Professional experience</h2><p class="lead">A concise overview of the environments and capabilities shaped through my career.</p></div>
-      <div class="timeline">
-        <div class="job"><h3>Data Analytics & Business Intelligence</h3><div class="sub">Recent professional work · United States</div><p>Focus on analytics, reporting, data transformation, workflow optimization and communicating operational insights. Add your confirmed current employer, title and dates here.</p></div>
-        <div class="job"><h3>Conduent Business Services</h3><div class="sub">June 2022 – August 2024 · Visakhapatnam, India</div><p>Supported U.S. banking operations involving housing and medical loans, verification workflows, quality performance, process documentation and team training.</p></div>
-        <div class="job"><h3>Concentrix</h3><div class="sub">July 2018 – April 2022</div><p>Built experience in customer operations, healthcare-related processes, transaction processing, quality review and operational accuracy.</p></div>
-      </div>
-      <p class="lead" style="font-size:12px">Review employer titles and dates before publishing. Keep confidential employer details and customer information out of this site.</p>
-    </div>
-  </section>
+<section id="skills"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Technical Skills</div><h2>Tools, methods, and platforms.</h2></div>
+  <div class="skills">
+    <div class="skillbox"><h3>Analytics & Visualization</h3><p>SQL, Excel, Power BI, Tableau, Looker, DAX, Power Query, KPI reporting, data storytelling</p></div>
+    <div class="skillbox"><h3>Programming</h3><p>Python, R, PySpark</p></div>
+    <div class="skillbox"><h3>Data Engineering</h3><p>ETL/ELT, Azure Data Factory, Microsoft Fabric, data pipelines, automation</p></div>
+    <div class="skillbox"><h3>Warehousing & Modeling</h3><p>Snowflake, Azure, AWS, Redshift, dbt, dimensional modeling, star schema</p></div>
+    <div class="skillbox"><h3>Statistics & Machine Learning</h3><p>Predictive analytics, regression, classification, clustering, anomaly detection, A/B testing</p></div>
+    <div class="skillbox"><h3>Governance & Delivery</h3><p>Data lineage, metadata management, data quality, validation, data integrity, root cause analysis, Agile, Scrum, stakeholder management</p></div>
+  </div>
+</div></section>
 
-  <section id="skills" style="background:#edf2f8">
-    <div class="wrap">
-      <div class="section-head"><div class="kicker">Technical toolkit</div><h2>Skills & technologies</h2></div>
-      <div class="skills">
-        <div class="skill"><h3>Analytics & programming</h3><p>SQL · Python · R · Pandas · Exploratory Data Analysis · Statistical Analysis</p></div>
-        <div class="skill"><h3>BI & visualization</h3><p>Power BI · Tableau · Excel · KPI design · Dashboard development · Data storytelling</p></div>
-        <div class="skill"><h3>Data engineering</h3><p>ETL/ELT · Azure Data Factory · PySpark · Data pipelines · Data transformation</p></div>
-        <div class="skill"><h3>Cloud & platforms</h3><p>Azure · AWS · Snowflake · Databricks · Cloud data workflows</p></div>
-        <div class="skill"><h3>Data governance</h3><p>Data quality · Data validation · Data lineage · Data profiling · Documentation</p></div>
-        <div class="skill"><h3>Data science</h3><p>Machine learning · Predictive modeling · Forecasting · Model evaluation</p></div>
-      </div>
-      <p class="lead" style="font-size:12px;margin-top:18px">Keep only technologies you can discuss confidently in an interview. Add tools to each project when you have demonstrated them.</p>
-    </div>
-  </section>
+<section id="education"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Education & Certifications</div><h2>Learning with a practical focus.</h2></div>
+  <div class="edu">
+    <article class="card"><small>Aug 2024 – May 2026</small><h3>Florida Atlantic University</h3><p>Master of Science, Business Analytics</p></article>
+    <article class="card"><small>May 2018</small><h3>Andhra University</h3><p>Bachelor of Science, Statistics and Computer Science</p></article>
+  </div>
+  <div class="card" style="margin-top:16px"><h3>Certifications</h3><p>Microsoft Certified: Power BI Data Analyst (PL-300) · SnowPro Core Certification · Google Data Analytics Professional Certificate · IBM Data Analyst Professional Certificate</p></div>
+</div></section>
 
-  <section id="education">
-    <div class="wrap">
-      <div class="section-head"><div class="kicker">Education</div><h2>Academic foundation</h2></div>
-      <div class="card"><h3>Master of Science in Business Analytics</h3><p>Florida Atlantic University · Graduated May 2026</p><div class="meta">Business Analytics · Data-driven decision making</div></div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="wrap">
-      <div class="contact">
-        <div class="kicker">Let's connect</div><h2>Have a data challenge to solve?</h2>
-        <p>I'm interested in opportunities across data analytics, business intelligence, data engineering and applied data science.</p>
-        <div class="actions">
-          <a class="btn primary" href="mailto:YOUR.EMAIL@example.com">Email me</a>
-          <a class="btn secondary" href="https://www.linkedin.com/in/YOUR-LINKEDIN/">LinkedIn</a>
-          <a class="btn secondary" href="https://github.com/YOUR-GITHUB-USERNAME">GitHub</a>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="contact"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Contact</div><h2>Let's turn data into impact.</h2><p>For opportunities in data analytics, business intelligence, data engineering, and applied data science, feel free to get in touch.</p></div>
+  <div class="contact">
+    <a class="btn primary" href="mailto:mounika160898@gmail.com">Email Mounika</a>
+    <a class="btn secondary" href="https://github.com/mmandala2024" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <p style="color:var(--soft);margin-top:20px">Los Angeles, California, USA</p>
+</div></section>
 </main>
-<footer><div class="wrap">© <span id="year"></span> Your Name · Built with GitHub Pages</div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body>
-</html>
+<footer><div class="wrap">© <span id="year"></span> Mounika Mandala · Built with a focus on clarity, data, and impact.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));</script>
+</body></html>
